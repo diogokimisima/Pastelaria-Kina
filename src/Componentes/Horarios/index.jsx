@@ -27,32 +27,32 @@ const HorarioCard = ({ titulo, linhas }) => (
 
 const foodTruck = [
   { dia: 'SEGUNDA' },
-  { dia: 'TERÇA', endereco: 'Praça Paraíso', inicio: '17:00', fim: '23:30' },
-  { dia: 'QUARTA', endereco: 'Praça Paraíso', inicio: '17:00', fim: '23:30' },
-  { dia: 'QUINTA', endereco: 'Praça Paraíso', inicio: '17:00', fim: '23:30' },
-  { dia: 'SEXTA', endereco: 'Praça Paraíso', inicio: '17:00', fim: '23:30' },
-  { dia: 'SÁBADO', endereco: 'Praça Paraíso', inicio: '07:00', fim: '23:30' },
-  { dia: 'DOMINGO', endereco: 'Praça Paraíso', inicio: '17:00', fim: '23:30' },
+  { dia: 'TERÇA', endereco: 'Praça Paraíso', inicio: '17:30', fim: '23:00' },
+  { dia: 'QUARTA', endereco: 'Praça Paraíso', inicio: '17:30', fim: '23:00' },
+  { dia: 'QUINTA', endereco: 'Praça Paraíso', inicio: '17:30', fim: '23:00' },
+  { dia: 'SEXTA', endereco: 'Praça Paraíso', inicio: '17:30', fim: '23:00' },
+  { dia: 'SÁBADO', endereco: 'Praça Paraíso', inicio: '17:30', fim: '23:00' },
+  { dia: 'DOMINGO', endereco: 'Praça Paraíso', inicio: '17:30', fim: '23:00' },
 ];
 
 const feirasAracatuba = [
   { dia: 'SEGUNDA' },
   { dia: 'TERÇA' },
-  { dia: 'QUARTA', endereco: 'R. Tabajaras, 1000', inicio: '07:00', fim: '12:30' },
-  { dia: 'QUINTA', endereco: 'Praça São João', inicio: '07:00', fim: '12:30' },
-  { dia: 'SEXTA', endereco: 'R. Marcondes Salgado, 280', inicio: '07:00', fim: '12:30' },
-  { dia: 'SÁBADO', endereco: 'Praça Paraíso', inicio: '07:00', fim: '12:30' },
+  { dia: 'QUARTA', endereco: 'R. Tabajaras, 1000', inicio: '07:00', fim: '12:00' },
+  { dia: 'QUINTA', endereco: 'Praça São João', inicio: '07:00', fim: '12:00' },
+  { dia: 'SEXTA', endereco: 'R. Marcondes Salgado, 280', inicio: '07:00', fim: '12:00' },
+  { dia: 'SÁBADO', endereco: 'Praça Paraíso', inicio: '07:00', fim: '23:00' },
   { dia: 'DOMINGO' },
 ];
 
 const feirasBirigui = [
   { dia: 'SEGUNDA' },
-  { dia: 'TERÇA', endereco: 'R. Edgar Ajax dos Réis, 999', inicio: '16:00', fim: '21:00' },
+  { dia: 'TERÇA' },
   { dia: 'QUARTA', endereco: 'R. José Moimas, 2200', inicio: '16:00', fim: '22:00' },
   { dia: 'QUINTA', endereco: 'Praça Bairro Alto', inicio: '16:00', fim: '22:00' },
-  { dia: 'SEXTA', endereco: 'R. Wagih Rahal, 100', inicio: '16:00', fim: '22:00' },
+  { dia: 'SEXTA', endereco: 'Rodoviária - R. Augusto Leonard', inicio: '16:00', fim: '22:00' },
   { dia: 'SÁBADO', endereco: 'Praça Bíblia-Thereza Barbieri', inicio: '08:00', fim: '13:00' },
-  { dia: 'DOMINGO' },
+  { dia: 'DOMINGO', endereco: 'Parque do Povo (Lago Da Raquete)', inicio: '16:00', fim: '22:00' },
 ];
 
 export default function Horarios() {
